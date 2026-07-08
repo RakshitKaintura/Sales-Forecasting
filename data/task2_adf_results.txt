@@ -1,0 +1,2 @@
+Original series ADF p-value: 0.0003
+Differenced series ADF p-value: 0.0000

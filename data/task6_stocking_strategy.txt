@@ -1,0 +1,4 @@
+High Volume, Stable Demand: Maintain steady safety stock; use simple reorder-point replenishment; low forecasting risk.
+Low Volume, High Volatility: Keep lean stock, order more frequently in smaller batches; avoid large advance purchases.
+Growing Demand: Increase safety stock ahead of trend; renegotiate supplier terms for scale; monitor weekly.
+Declining Demand: Reduce future orders, run promotions to clear existing stock, avoid overcommitting capital.
